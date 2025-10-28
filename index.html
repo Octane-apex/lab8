@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 8 - JS Básico</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Laboratorio 8: JavaScript Básico</h1>
+    </header>
+
+    <main>
+        <!-- 1. Suma de tres valores -->
+        <section>
+            <h2>1. Suma de tres valores</h2>
+            <div class="input-group">
+                <input type="number" id="num1" placeholder="Valor 1">
+                <input type="number" id="num2" placeholder="Valor 2">
+                <input type="number" id="num3" placeholder="Valor 3">
+                <button onclick="sumarValores()">Calcular</button>
+            </div>
+            <p id="resultadoSuma" class="resultado"></p>
+        </section>
+
+        <!-- 2. Cuadrado de un número -->
+        <section>
+            <h2>2. Cuadrado de un número</h2>
+            <div class="input-group">
+                <input type="number" id="numeroCuadrado" placeholder="Ingrese un número">
+                <button onclick="calcularCuadrado()">Calcular</button>
+            </div>
+            <p id="resultadoCuadrado" class="resultado"></p>
+        </section>
+
+        <!-- 3. Promedio de calificaciones -->
+        <section>
+            <h2>3. Promedio de calificaciones</h2>
+            <div class="input-group">
+                <input type="text" id="nombreEst" placeholder="Nombre del estudiante">
+                <input type="number" id="nota1" placeholder="Nota 1">
+                <input type="number" id="nota2" placeholder="Nota 2">
+                <input type="number" id="nota3" placeholder="Nota 3">
+                <button onclick="calcularPromedio()">Calcular</button>
+            </div>
+            <p id="resultadoPromedio" class="resultado"></p>
+        </section>
+
+        <!-- 4. Conversión de unidades -->
+        <section>
+            <h2>4. Conversión de unidades (metros)</h2>
+            <div class="input-group">
+                <input type="number" id="metros" placeholder="Ingrese metros">
+                <button onclick="convertirUnidades()">Convertir</button>
+            </div>
+            <p id="resultadoConversion" class="resultado"></p>
+        </section>
+
+        <!-- 5. Comparación de dos valores -->
+        <section>
+            <h2>5. Comparación de dos valores</h2>
+            <div class="input-group">
+                <input type="number" id="valorA" placeholder="Número 1">
+                <input type="number" id="valorB" placeholder="Número 2">
+                <button onclick="compararValores()">Comparar</button>
+            </div>
+            <p id="resultadoComparacion" class="resultado"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 - Lab 8 | JavaScript Básico</p>
+    </footer>
+</body>
+</html>
